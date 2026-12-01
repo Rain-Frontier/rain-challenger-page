@@ -27,14 +27,15 @@ const TRANSLATIONS = {
     "nav.home": "ホーム",
     "nav.quests": "クエスト",
 
-    "home.docTitle": "Rain Challenger ページ",
+    "home.docTitle": "Rain Challenger",
+    "quests.docTitle": "Rain Challenger クエスト一覧",
 
     "intro.title": "Rain Challengerとは？",
     // Japanese has no spaces between sentences: keep on one line (a line break would add one)
-    "intro.text": `Rain Challengerは、特定の条件のもと、制限時間内に一連のクエストをクリアするチャレンジです。各クエストでは5種類の武器から1つを選んで挑戦できます。すべてのチャレンジを達成したら、報酬を受け取るために、すべてのスクリーンショットをこちらの<a href="${DISCORD_SUBMIT}">Discordチャンネル</a>に提出して確認を受けてください。`,
+    "intro.text": `Rain Challengerは、決められた条件と制限時間のもとで、指定のクエストをすべてクリアするチャレンジです。本家シリーズの闘技場クエストのように、各クエストは6種類の武器から1つを選んで挑戦できます。すべてクリアしたら、スクリーンショットをまとめて<a href="${DISCORD_SUBMIT}">Discordチャンネル</a>に提出してください。確認が取れ次第、報酬を受け取れます。`,
 
     "rules.title": "ルール",
-    "rules.callout": "<b>挑戦する前に、各クエスト固有のルールを必ずよく読んでください。</b>",
+    "rules.callout": "<b>挑戦する前に、各クエスト固有のルールを必ず確認してください。</b>",
 
     "rewards.title": "報酬",
 

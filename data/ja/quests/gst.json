@@ -6,13 +6,13 @@
     "weapon": [
       {
         "tag": "allowed",
-        "restriction": "G級武器（遷悠・剛種/覇種 可）"
+        "restriction": "G級武器（遷悠・剛種/覇種も可）"
       }
     ],
     "armor": [
       {
         "tag": "allowed",
-        "restriction": "G級/課金防具(GPまで)（遷悠・剛種/覇種 可）"
+        "restriction": "G級/課金防具（GPまで、遷悠・剛種/覇種も可）"
       },
       {
         "tag": "allowed",
@@ -22,11 +22,11 @@
     "skills": [
       {
         "tag": "banned",
-        "restriction": "秘伝/Tech 不可"
+        "restriction": "秘伝スキル/秘伝開眼奥義 不可"
       },
       {
         "tag": "banned",
-        "restriction": "不退ノ構"
+        "restriction": "不退ノ構 不可"
       }
     ]
   }
