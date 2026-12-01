@@ -11,11 +11,11 @@
     "weapon": [
       {
         "tag": "allowed",
-        "restriction": "辿異（プレミアム可）"
+        "restriction": "辿異武器 可（課金武器も可）"
       },
       {
         "tag": "banned",
-        "restriction": "毒属性MS 不可"
+        "restriction": "毒マグネットスパイク 不可"
       }
     ],
     "armor": [
