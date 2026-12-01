@@ -26,6 +26,10 @@
       {
         "tag": "allowed",
         "restriction": "Premium/Tower allowed (g-rank only)"
+      },
+      {
+        "tag": "banned",
+        "restriction": "Sleep weapons not allowed"
       }
     ],
     "armor": [
@@ -36,10 +40,6 @@
       {
         "tag": "allowed",
         "restriction": "G cuff only"
-      },
-      {
-        "tag": "banned",
-        "restriction": "Sleep weapons not allowed"
       }
     ],
     "skills": [
