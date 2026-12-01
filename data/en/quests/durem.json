@@ -9,7 +9,7 @@
     "sns": "9:44.XX",
     "ham": "12:34.XX",
     "saf": "10:24.XX",
-    "bow": "14:14.XX"
+    "ton": "05:29.XX"
   },
   "restrictions": {
     "general": [
@@ -36,6 +36,10 @@
       {
         "tag": "allowed",
         "restriction": "G cuff only"
+      },
+      {
+        "tag": "banned",
+        "restriction": "Sleep weapons not allowed"
       }
     ],
     "skills": [
